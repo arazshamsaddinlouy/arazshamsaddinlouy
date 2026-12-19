@@ -1,0 +1,30 @@
+REPOSITORY ABOUT-DESCRIPTIONS AND TOPICS (set manually with gear icon on repo page)
+
+1) arazshamsaddinlouy/portfolio
+Description:
+Personal portfolio built with Next.js, TypeScript, and responsive UI to showcase frontend architecture and selected engineering work.
+Website: https://arazshams.vercel.app
+Topics: portfolio, nextjs, typescript, frontend, react, responsive-design
+
+2) arazshamsaddinlouy/ngx-persian-datepicker
+Description:
+Reusable Angular Jalali datepicker with RTL, Persian numerals, Reactive Forms, date constraints, and optional time selection.
+Topics: angular, angular-components, datepicker, jalali, persian-calendar, rtl, typescript
+
+3) arazshamsaddinlouy/audio-player
+Description:
+Customizable Angular audio player with playlists, themes, playback controls, and responsive UI.
+Topics: angular, audio-player, typescript, reusable-components, music-player
+
+4) arazshamsaddinlouy/adib-carpet
+SECURITY FIRST. This repository includes a tracked .env in its public main branch.
+Review/rotate all exposed credentials, remove .env from tracking, and decide whether
+repository history must be rewritten before featuring this project.
+Once security is remediated, replace the default create-next-app README with an
+accurate project-specific overview. Do not pin until then.
+
+PROFILE REMINDERS
+- Change 13+ years to 11+ years for consistency with LinkedIn and documented work history.
+- Highlight architectural decisions, measurable impact, tests and deployment, not just technology names.
+- On GitHub profile, click 'Customize your pins' to reorder.
+- Ensure all public code you showcase has an accurate README and no secrets/client data.

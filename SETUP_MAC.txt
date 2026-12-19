@@ -1,0 +1,35 @@
+GITHUB PROFILE REFRESH — APPLY ON MAC
+
+This package replaces ONLY the README.md in your special GitHub profile repository:
+  https://github.com/arazshamsaddinlouy/arazshamsaddinlouy
+
+1. Copy the ZIP into ~/Downloads and unzip it.
+2. In Terminal:
+
+  cd ~/Projects
+  git clone https://github.com/arazshamsaddinlouy/arazshamsaddinlouy.git github-profile-araz
+  cd github-profile-araz
+  cp ~/Downloads/github_profile_refresh/README.md ./README.md
+  git diff -- README.md
+  git add README.md
+  git commit -m "docs: refresh GitHub profile to match LinkedIn and portfolio"
+  git push
+
+If this repository already exists locally, open it instead of cloning again.
+
+Suggested repo pin order:
+  1) portfolio
+  2) ngx-persian-datepicker
+  3) audio-player
+  4) a polished public project with a live demo, once reviewed
+
+Suggested profile bio (copy manually into Edit profile):
+Senior Frontend Engineer | React, Next.js & TypeScript | Frontend Architecture & Technical Leadership
+
+Profile location:
+Antalya, Türkiye
+
+Profile website:
+https://arazshams.vercel.app
+
+DO NOT publish client/employer source code without authorization.

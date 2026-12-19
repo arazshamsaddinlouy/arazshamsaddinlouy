@@ -1,0 +1,24 @@
+SECURITY ACTION REQUIRED — adib-carpet
+
+Observed on the public GitHub page:
+  https://github.com/arazshamsaddinlouy/adib-carpet/blob/main/.env
+
+The committed .env includes a MySQL connection password and a NEXTAUTH_SECRET.
+Do not paste or share their values.
+
+Priority:
+1. Rotate/revoke the affected passwords/secrets in every environment that uses them.
+   Check whether the MySQL password is reused for other accounts or servers.
+2. Ensure the root .gitignore ignores .env (while allowing .env.example).
+3. Stop tracking the file without deleting your local copy:
+      git rm --cached .env
+      git add .gitignore
+      git commit -m "security: stop tracking environment secrets"
+      git push
+4. Create an .env.example containing only PLACEHOLDER values.
+5. The old values remain in Git history after the above commit.
+   If history cleanup is required, coordinate any history rewrite with other
+   collaborators, and use an appropriate Git history rewrite tool (e.g. git-filter-repo).
+6. Check GitHub security alerts and audit other repositories for tokens and secrets.
+
+A public .env is not automatically safe just because the DB URL points to localhost.

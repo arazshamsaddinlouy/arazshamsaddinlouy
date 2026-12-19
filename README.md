@@ -1,49 +1,76 @@
-<p align="center">
-  <a href="https://arazshams.vercel.app" target="_blank">
-    <img src="https://img.shields.io/badge/Portfolio-Visit-2D3748?style=for-the-badge&logo=vercel&logoColor=white" alt="Portfolio">
-  </a>
-  <a href="https://www.linkedin.com/in/araz-shams/" target="_blank">
-    <img src="https://img.shields.io/badge/LinkedIn-Connect-0077B5?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn">
-  </a>
-   <a href="mailto:araz.shamsaddin@gmail.com">
-    <img src="https://img.shields.io/badge/Email-Contact-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Email">
-  </a>
-</p>
+<div align="center">
 
-# 👋 Hi, I'm Araz Shamsaddinlouy
+# Hi, I'm Araz Shamsaddinlouy 👋
 
-**Senior Front-end Engineer** with 13+ years of experience building scalable and high-performance web applications. Specialized in React, Angular, Next.js, and TypeScript, with a strong focus on frontend architecture, performance optimization, and delivering reliable user experiences.
+### Senior Frontend Engineer · Frontend Lead
 
----
+**React · Next.js · TypeScript · Angular · Vue / Nuxt**
 
-### ✨ About Me
-I'm passionate about creating modern web experiences with clean architecture, high performance, and exceptional user experience. Throughout my career, I've collaborated with cross-functional teams to develop enterprise applications, fintech platforms, SaaS products, and large-scale web solutions. I enjoy transforming complex business requirements into intuitive, scalable, and maintainable user interfaces.
+I design frontend systems that stay fast, reliable, and maintainable as products and teams grow.
+
+📍 Antalya, Türkiye &nbsp;·&nbsp; 🌍 Open to international remote and relocation opportunities
+
+[**Portfolio**](https://arazshams.vercel.app) &nbsp;·&nbsp; [**LinkedIn**](https://www.linkedin.com/in/araz-shams/) &nbsp;·&nbsp; [**Email**](mailto:araz.shamsaddin@gmail.com)
+
+</div>
 
 ---
 
-### 🛠️ Technical Expertise
-- **Frontend**: React, Angular, Next.js, TypeScript, JavaScript, Redux, Zustand, RxJS
-- **Styling**: Tailwind CSS, Ant Design, Bootstrap, SCSS, CSS3
-- **Backend & Database**: Node.js, Express, MySQL, MongoDB, PostgreSQL
-- **Tools & Practices**: Component Architecture, State Management, SSR, Performance Optimization, SEO, Responsive Design, Webpack, Git
+## What I bring
+
+I'm a **Senior Frontend Engineer with 11+ years of professional experience** building enterprise platforms, fintech applications, marketplaces, and modern web products.
+
+I work across the full frontend lifecycle: **architecture, component systems, performance, API integration, testing, CI/CD, and technical leadership**. My strongest focus is React, Next.js, and TypeScript; I also have substantial hands-on experience with Angular and Vue/Nuxt.
+
+### Selected engineering impact
+
+| Area | Work and results |
+| --- | --- |
+| **Frontend leadership — Dealy** | Led a React admin platform and Next.js customer application spanning **30+ business modules** and **100+ API endpoints**; mentored **two frontend developers**. |
+| **Performance** | Reduced application loading time by **more than 3 seconds** and JavaScript bundle size from approximately **10 MB to under 3 MB** through code splitting, caching, and optimized data fetching. |
+| **Quality and delivery** | Established approximately **1,000 automated tests**, and defined Docker-based lint, test, build, and release checks. |
+| **Enterprise & fintech — ISC** | Architected React-based systems including the **Asian Clearing Union (ACU)** administration/member portals and an internal portal used by approximately **1,000 unique users daily**. |
+| **Real-time applications — A-GOS** | Built an **SSE-powered AI chef assistant** with Nuxt 4, Vue 3, and TypeScript; standardized frontend API services. |
+
+> Most commercial systems above were developed for clients or employers, so their private repositories are not published here. The project descriptions summarize my contributions without exposing proprietary source code.
+
+## Technology focus
+
+| Category | Tools and expertise |
+| --- | --- |
+| **Frontend** | React, Next.js, Angular, Vue, Nuxt, TypeScript, JavaScript |
+| **State & data** | TanStack Query, Redux, Zustand, RxJS, NgRx, REST API integration, Orval |
+| **Architecture** | Feature-based modular design, SSR, responsive UI, authentication, RBAC, performance optimization |
+| **Quality & delivery** | Vitest, React Testing Library, unit/integration testing, Git, Docker, CI/CD |
+| **Backend** | Node.js, Express.js, Sequelize, MySQL |
+| **UI** | Tailwind CSS, Ant Design, accessible component systems |
+
+## Public repositories
+
+These are examples of code I can share publicly:
+
+| Repository | Why it matters |
+| --- | --- |
+| [**Portfolio**](https://github.com/arazshamsaddinlouy/portfolio) | My personal site, built with **Next.js and TypeScript**, showcasing selected projects and frontend UI work. [Live site](https://arazshams.vercel.app) |
+| [**Angular Persian Datepicker**](https://github.com/arazshamsaddinlouy/ngx-persian-datepicker) | A reusable Jalali datepicker with RTL, Persian numerals, date constraints, and Angular Forms integration. |
+| [**Angular Audio Player**](https://github.com/arazshamsaddinlouy/audio-player) | A customizable Angular audio player with playlists, playback controls, themes, and responsive layouts. |
+
+## Commercial project experience
+
+- **Dealy** — Frontend leadership across a complex marketplace: React, Next.js, TypeScript, TanStack Query, modular architecture, performance optimization, and automated testing.
+- **Informatics Services Corporation (ISC)** — Enterprise and financial systems, including the Asian Clearing Union platform, corporate and recruitment portals, and internal applications.
+- **Niwan** — Modernization of financial administration interfaces with React, TypeScript, testing, and scalable state management.
+- **A-GOS** — Nuxt/Vue development and a real-time AI assistant using Server-Sent Events.
+- **ProptIQ** — Angular 19, RxJS, NgRx, and SSR for AI-assisted real estate analysis and forecasts.
+
+More context is available on my [portfolio](https://arazshams.vercel.app) and [LinkedIn](https://www.linkedin.com/in/araz-shams/).
 
 ---
 
-### 🌐 Featured Projects
-- **[ProptIQ Real Estate](https://arazshams.vercel.app)** - AI-powered real estate platform for discovering and evaluating properties based on budget and investment goals (Angular, TypeScript, SSR).
-- **[TalaeShow](https://arazshams.vercel.app)** - Modern gold and silver trading platform focused on performance and user experience (React, TypeScript, Vite).
-- **[Ergo Raffle](https://arazshams.vercel.app)** - Crowdfunding and raffle platform with responsive interfaces and backend integration (React, JavaScript, REST API).
+<div align="center">
 
-*(For more details and other projects, visit my portfolio website)*
+**Building software with an eye for architecture, performance, and the people who use it.**
 
----
+[Portfolio](https://arazshams.vercel.app) · [LinkedIn](https://www.linkedin.com/in/araz-shams/) · [Get in touch](mailto:araz.shamsaddin@gmail.com)
 
-### 📫 Connect with Me
-- **Portfolio**: [arazshams.vercel.app](https://arazshams.vercel.app)
-- **LinkedIn**: [Araz Shamsaddinlouy](https://www.linkedin.com/in/arazshams/)
-- **GitHub**: [arazshamsaddinlouy](https://github.com/arazshamsaddinlouy)
-- **Email**: [araz.shamsaddin@gmail.com](mailto:araz.shamsaddin@gmail.com)
-
----
-
-> *"Building scalable and high-performance web applications."*
+</div>
